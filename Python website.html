@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Python Code Library</title>
+<style>
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(to bottom right, #f073db, #d1c4e9);
+text-align: center;
+padding: 20px;
+color: #4b0082;
+}
+h1 { font-size: 48px; text-shadow: 2px 2px #b39ddb; }
+h2 { font-size: 32px; margin-top: 30px; color: #6a1b9a; text-decoration: underline; }
+.button {
+display: inline-block;
+margin: 8px;
+padding: 12px 20px;
+background: linear-gradient(to right, #7b68ee, #9370db);
+color: white;
+font-size: 16px;
+font-weight: bold;
+border-radius: 12px;
+cursor: pointer;
+transition: 0.3s;
+}
+.button:hover { background: linear-gradient(to right, #6a5acd, #8a2be2); transform: scale(1.05); }
+pre {
+background-color: #eee;
+border: 1px solid #ccc;
+padding: 15px;
+text-align: left;
+width: 80%;
+margin: 10px auto;
+border-radius: 8px;
+overflow-x: auto;
+display: none;
+}
+.section { margin: 30px 0; padding: 20px; background-color: rgba(255,255,255,0.7); border-radius: 15px; }
+</style>
+</head>
+<body>
+
+<h1>Python Code Library</h1>
+<p>Click a button to see Python code. Free codes are open; premium codes need unlocking.</p>
+
+<!-- Free Codes Section -->
+<div class="section">
+<h2>Free Python Codes</h2>
+<!-- Buttons -->
+<button class="button" onclick="showCode('free1')">Hello World</button>
+<button class="button" onclick="showCode('free2')">Calculator</button>
+<button class="button" onclick="showCode('free3')">Number Guess</button>
+<button class="button" onclick="showCode('free4')">Fibonacci</button>
+<button class="button" onclick="showCode('free5')">Even or Odd</button>
+<button class="button" onclick="showCode('free6')">Factorial</button>
+<button class="button" onclick="showCode('free7')">Palindrome Check</button>
+<button class="button" onclick="showCode('free8')">Prime Check</button>
+<button class="button" onclick="showCode('free9')">GCD Calculator</button>
+<button class="button" onclick="showCode('free10')">LCM Calculator</button>
+<button class="button" onclick="showCode('free11')">Reverse String</button>
+<button class="button" onclick="showCode('free12')">Sum of List</button>
+<button class="button" onclick="showCode('free13')">Max in List</button>
+<button class="button" onclick="showCode('free14')">Min in List</button>
+<button class="button" onclick="showCode('free15')">Count Words</button>
+<button class="button" onclick="showCode('free16')">Multiplication Table</button>
+<button class="button" onclick="showCode('free17')">Temperature Converter</button>
+<button class="button" onclick="showCode('free18')">Turtle Square</button>
+<button class="button" onclick="showCode('free19')">Turtle Circle</button>
+<button class="button" onclick="showCode('free20')">Simple Turtle Art</button>
+
+<!-- Free Code Blocks -->
+<pre id="free1">print("Hello World!")</pre>
+<pre id="free2">num1=int(input("First: "))\nnum2=int(input("Second: "))\nprint("Sum:", num1+num2)</pre>
+<pre id="free3">import random\nnumber=random.randint(1,10)\nguess=int(input("Guess 1-10: "))\nprint("Correct!" if guess==number else f"Wrong! {number}")</pre>
+<pre id="free4">a,b=0,1\nfor i in range(10):\n print(a)\n a,b=b,a+b</pre>
+<pre id="free5">num=int(input("Number: "))\nprint("Even" if num%2==0 else "Odd")</pre>
+<pre id="free6">def fact(n):\n return 1 if n==0 else n*fact(n-1)\nprint(fact(5))</pre>
+<pre id="free7">s=input("String: ")\nprint("Palindrome" if s==s[::-1] else "Not Palindrome")</pre>
+<pre id="free8">n=int(input("Number: "))\nprime=True\nfor i in range(2,n):\n if n%i==0: prime=False\nprint("Prime" if prime else "Not Prime")</pre>
+<pre id="free9">import math\nprint(math.gcd(12,18))</pre>
+<pre id="free10">import math\ndef lcm(a,b): return abs(a*b)//math.gcd(a,b)\nprint(lcm(12,18))</pre>
+<pre id="free11">s=input("String: ")\nprint(s[::-1])</pre>
+<pre id="free12">lst=[1,2,3,4,5]\nprint(sum(lst))</pre>
+<pre id="free13">lst=[3,7,2]\nprint(max(lst))</pre>
+<pre id="free14">lst=[3,7,2]\nprint(min(lst))</pre>
+<pre id="free15">s="Hello world hello"\nprint(len(s.split()))</pre>
+<pre id="free16">n=int(input("Number: "))\nfor i in range(1,11): print(n,"x",i,"=",n*i)</pre>
+<pre id="free17">c=int(input("Celsius: "))\nprint("Fahrenheit:", (c*9/5)+32)</pre>
+<pre id="free18">import turtle\nt=turtle.Turtle()\nfor i in range(4):\n t.forward(100)\n t.right(90)\nturtle.done()</pre>
+<pre id="free19">import turtle\nt=turtle.Turtle()\nt.circle(50)\nturtle.done()</pre>
+<pre id="free20">import turtle\nt=turtle.Turtle()\nfor i in range(36):\n t.forward(100)\n t.right(170)\nturtle.done()</pre>
+</div>
+
+<!-- Premium Codes Section -->
+<div class="section">
+<h2>Premium Python Codes</h2>
+<!-- Buttons -->
+<button class="button" id="pbtn1" onclick="premiumCode('pcode1')">Advanced Game</button>
+<button class="button" id="pbtn2" onclick="premiumCode('pcode2')">Data Manager</button>
+<button class="button" id="pbtn3" onclick="premiumCode('pcode3')">Quiz Maker</button>
+<button class="button" id="pbtn4" onclick="premiumCode('pcode4')">Graphics App</button>
+<button class="button" id="pbtn5" onclick="premiumCode('pcode5')">Web Scraper</button>
+<button class="button" id="pbtn6" onclick="premiumCode('pcode6')">Turtle Star</button>
+<button class="button" id="pbtn7" onclick="premiumCode('pcode7')">Advanced Calculator</button>
+<button class="button" id="pbtn8" onclick="premiumCode('pcode8')">Snake Game</button>
+<button class="button" id="pbtn9" onclick="premiumCode('pcode9')">Tic Tac Toe</button>
+<button class="button" id="pbtn10" onclick="premiumCode('pcode10')">Guess the Word</button>
+<button class="button" id="pbtn11" onclick="premiumCode('pcode11')">File Manager</button>
+<button class="button" id="pbtn12" onclick="premiumCode('pcode12')">Password Generator</button>
+<button class="button" id="pbtn13" onclick="premiumCode('pcode13')">Currency Converter</button>
+<button class="button" id="pbtn14" onclick="premiumCode('pcode14')">Calendar App</button>
+<button class="button" id="pbtn15" onclick="premiumCode('pcode15')">Contact Book</button>
+<button class="button" id="pbtn16" onclick="premiumCode('pcode16')">Quiz App</button>
+<button class="button" id="pbtn17" onclick="premiumCode('pcode17')">Calculator GUI</button>
+<button class="button" id="pbtn18" onclick="premiumCode('pcode18')">Turtle Flower</button>
+<button class="button" id="pbtn19" onclick="premiumCode('pcode19')">Maze Game</button>
+<button class="button" id="pbtn20" onclick="premiumCode('pcode20')">File Encryptor</button>
+
+<!-- Premium Code Blocks -->
+<pre id="pcode1"># Advanced Game Example\nimport random\ndef play_game():\n print("Advanced Game!")\nplay_game()</pre>
+<pre id="pcode2"># Data Manager Example\ndata=[]\ndef add(x): data.append(x)\ndef show(): print(data)\nadd(10)\nshow()</pre>
+<pre id="pcode3"># Quiz Maker Example\nquestions={'Q1':'A','Q2':'B'}\nfor q,a in questions.items(): print(q,a)</pre>
+<pre id="pcode4"># Graphics App Example\nimport turtle\nt=turtle.Turtle()\nt.forward(100)\nt.right(90)\nturtle.done()</pre>
+<pre id="pcode5"># Web Scraper Example\nimport requests\nprint(requests.get('https://example.com').text[:100])</pre>
+<pre id="pcode6">import turtle\nt=turtle.Turtle()\nfor i in range(5):\n t.forward(100)\n t.right(144)\nturtle.done()</pre>
+<pre id="pcode7"># Advanced Calculator Example\nprint("Add, Subtract, Multiply, Divide")</pre>
+<pre id="pcode8"># Snake Game Example\nprint("Snake Game Placeholder")</pre>
+<pre id="pcode9"># Tic Tac Toe Example\nprint("Tic Tac Toe Placeholder")</pre>
+<pre id="pcode10"># Guess the Word Example\nprint("Guess the Word Placeholder")</pre>
+<pre id="pcode11"># File Manager Example\nprint("File Manager Placeholder")</pre>
+<pre id="pcode12"># Password Generator Example\nprint("Password Generator")</pre>
+<pre id="pcode13"># Currency Converter Example\nprint("Currency Converter")</pre>
+<pre id="pcode14"># Calendar App Example\nprint("Calendar App")</pre>
+<pre id="pcode15"># Contact Book Example\nprint("Contact Book")</pre>
+<pre id="pcode16"># Quiz App Example\nprint("Quiz App")</pre>
+<pre id="pcode17"># Calculator GUI Example\nprint("Calculator GUI")</pre>
+<pre id="pcode18">import turtle\nt=turtle.Turtle()\nfor i in range(36):\n t.forward(100)\n t.right(170)\nturtle.done()</pre>
+<pre id="pcode19"># Maze Game Example\nprint("Maze Game Placeholder")</pre>
+<pre id="pcode20"># File Encryptor Example\nprint("File Encryptor Placeholder")</pre>
+
+</div>
+
+<!-- Unlock Button -->
+<div class="section">
+<button class="button" onclick="unlockPremium()">Unlock Premium Codes</button>
+</div>
+
+<script>
+function showCode(id){
+const pres = document.querySelectorAll('pre');
+pres.forEach(pre => pre.style.display='none');
+document.getElementById(id).style.display='block';
+}
+
+function premiumCode(id){
+const btn = document.querySelector(`[onclick*="${id}"]`);
+if(btn.dataset.unlocked === "true"){ showCode(id); }
+else{ alert("You must unlock this code first using the 'Unlock Premium Codes' button!"); }
+}
+
+function unlockPremium(){
+const code = prompt("Enter your unlock code for a premium script:");
+const codeMap = {
+"AG123":"pbtn1","DM123":"pbtn2","QM123":"pbtn3","GA123":"pbtn4","WS123":"pbtn5",
+"TS123":"pbtn6","AC123":"pbtn7","SG123":"pbtn8","TT123":"pbtn9","GW123":"pbtn10",
+"FM123":"pbtn11","PG123":"pbtn12","CC123":"pbtn13","CA123":"pbtn14","CB123":"pbtn15",
+"QA123":"pbtn16","CG123":"pbtn17","TF123":"pbtn18","MG123":"pbtn19","FE123":"pbtn20"
+};
+if(codeMap[code]){
+const btnId = codeMap[code];
+const btn = document.getElementById(btnId);
+btn.dataset.unlocked = "true";
+alert("Premium code unlocked! Click the button to view it.");
+} else {
+alert("Invalid code. Please pay to get a valid unlock code.");
+}
+}
+</script>
+
+</body>
+</html>
